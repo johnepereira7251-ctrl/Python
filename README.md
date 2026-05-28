@@ -18,4 +18,4 @@ esse é meu orimeiro readme
 1) Elemento 1 
 2) Elemento 2 
 
-![link da imagem](https://stock.adobe.com/br/search?k=4k+desktop+wallpaper)
+![link da imagem](https://cdn.prod.website-files.com/606907b169dcd481e8fd42c4/628fcc28ae967c5ccc32de0c_data-science.jpg)
